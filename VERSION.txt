@@ -1,8 +1,14 @@
 Bill Designer Pro Website
-Version: v4
+Version: v6
 
-Changes in v4:
-- App-inspired cyan, electric-blue and violet theme.
-- Improved Get a Quote CTA spacing and alignment.
-- Active footer navigation link highlighted in cyan/blue.
-- Preserved responsive/mobile-first styling and central configuration.
+Changes in v6:
+- New look: dark animated hero with app phone mock-ups, USP stats strip, "three promises" cards
+  (free 24x7 lifetime support, no advertisements, no background jobs), comparison table, data-privacy section.
+- Content checked against the app source (v1.1.1): no ad/analytics code, no background services, only network
+  permissions, GST/IGST, EMI up to 360 months, UPI QR, Excel export, backup/restore, multi-phone numbering, offline use.
+- Demo download now sits behind a request form (name, business/purpose, phone, email). Each request is e-mailed to you
+  and then the APK download unlocks. Configure under demoApp.leadForm in assets/config.js.
+- App preview screens redrawn to match the real app (Demo Point purple/teal theme, real screen names).
+- Added manual/gmail-app-password.html so the link used inside the app opens the guide.
+- Features page rewritten from the real feature list; support wording updated to "free for life".
+- Privacy policy mentions demo requests.
