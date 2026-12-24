@@ -5,7 +5,7 @@
   and the demo-app section. Every page reads its values from here.
 */
 window.BDP_CONFIG = {
-  version: "v6",
+  version: "v7",
   brandName: "Bill Designer Pro",
   websiteUrl: "https://billdesigner.in",
 
@@ -51,11 +51,11 @@ window.BDP_CONFIG = {
     allowDownload: true,
     shopName: "DemoPoint",
     shopTagline: "Test Shop",
-    appVersion: "1.1.1",
-    apkFile: "downloads/DemoPoint-v1.1.1.apk",
+    appVersion: "1.2.0",
+    apkFile: "downloads/DemoPoint-v1.2.0.apk",
     apkSize: "2.6 MB",
     minAndroid: "Android 7.0 or newer",
-    apkSha256: "57cc9b1145f69cfa1aa3f29c6e80591904cf71f9250e7c08280a57a7609af122",
+    apkSha256: "3636bdbd3a97a436fe7ef4e1b06d9de20d7bf3c2b34cd58a6ad8c399c4247979",
     loginNote: "Sign in with your own Google (Gmail) account to start testing the demo shop.",
 
     leadForm: {
@@ -72,11 +72,11 @@ window.BDP_CONFIG = {
     screenshots: [
       { src: "screens/login.svg", title: "Sign in once", caption: "Login with your shop's Google account. After that it works offline too." },
       { src: "screens/dashboard.svg", title: "Invoice Dashboard", caption: "Search by invoice number, name or phone. Send on WhatsApp in one tap." },
-      { src: "screens/new-invoice.svg", title: "Create GST Invoice", caption: "Buyer, items, payment mode and GST totals in one clear form." },
+      { src: "screens/new-invoice.svg", title: "Create Invoice", caption: "Switch GST on or off, then add the buyer, items and payment mode." },
       { src: "screens/invoice-pdf.svg", title: "Print-ready A4 PDF", caption: "Your logo, GST split, amount in words, bank details and UPI QR." },
       { src: "screens/export.svg", title: "Export to Excel", caption: "One month, a full year, or every invoice, ready for your accountant." },
       { src: "screens/backup.svg", title: "Backup and Restore", caption: "Keep a copy of every invoice, and restore it any time." },
-      { src: "screens/settings.svg", title: "GST settings", caption: "Set your GST rate, price mode and IGST for inter-state sales." },
+      { src: "screens/settings.svg", title: "GST settings", caption: "Turn GST on or off, and set the rate, price mode and IGST." },
       { src: "screens/email.svg", title: "Email and auto-backup", caption: "Send invoices from your own Gmail and back up automatically." }
     ]
   }
