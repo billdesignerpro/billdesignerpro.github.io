@@ -1,0 +1,4 @@
+{ "shops": {
+    "demopoint": { "enabled": true, "message": "Subscription expired", "contact": "919477715945" }
+  } 
+}
