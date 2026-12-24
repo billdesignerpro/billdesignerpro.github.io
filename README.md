@@ -1,4 +1,4 @@
-# Bill Designer Pro Website (v6)
+# Bill Designer Pro Website (v7)
 
 Static website for Bill Designer Pro, deployed with GitHub Pages on `billdesigner.in` (keep the `CNAME` file).
 

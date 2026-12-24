@@ -358,3 +358,13 @@ code{background:#eef1fb;border-radius:6px;padding:1px 6px;font-family:ui-monospa
 .marquee span::before{content:"◆";color:var(--cyan);margin-right:12px;font-size:.7rem}
 @keyframes scroll{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.hero.dark-hero::before,.hero.dark-hero::after,.hero-phones .phone,.marquee .track{animation:none!important}}
+
+/* GST / no-GST sample bills */
+.bills{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.bill{background:#fff;border:1px solid var(--border);border-top:5px solid var(--text);border-radius:8px;padding:18px;box-shadow:var(--shadow);font-variant-numeric:tabular-nums}
+.bill h3{font-size:1rem;margin:0 0 10px;color:var(--text)}
+.bill p{margin:0 0 10px;color:var(--muted)}
+.bill dl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin:0;font-size:.9rem;border-top:1px dashed var(--border);padding-top:10px}
+.bill dd{margin:0;text-align:right}
+.bill .total{font-weight:800;font-size:1.05rem}
+@media(max-width:480px){.bills{grid-template-columns:1fr}}

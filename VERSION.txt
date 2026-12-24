@@ -1,6 +1,9 @@
 Bill Designer Pro Website
-Version: v6
+Version: v7
 
+Changes in v7:
+- Highlights GST and non-GST billing (home, features, FAQ, app preview screens).
+- Demo APK updated to 1.2.0.
 Changes in v6:
 - New look: dark animated hero with app phone mock-ups, USP stats strip, "three promises" cards
   (free 24x7 lifetime support, no advertisements, no background jobs), comparison table, data-privacy section.
